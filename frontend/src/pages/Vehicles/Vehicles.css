@@ -1,0 +1,61 @@
+.vstat { display: flex; align-items: center; gap: 14px; }
+.vs-icon { font-size: 2rem; }
+.vs-icon.primary { color: var(--primary); }
+.vs-icon.success { color: var(--success); }
+.vs-icon.warning { color: var(--warning); }
+.vs-icon.muted { color: var(--text-muted); }
+.vstat h3 { font-size: 1.6rem; font-weight: 700; color: var(--text-primary); }
+.vstat p { font-size: 0.75rem; color: var(--text-muted); }
+
+.vehicles-table { display: flex; flex-direction: column; }
+
+.vt-header {
+  display: grid;
+  grid-template-columns: 1.2fr 1.5fr 1.2fr 1.2fr 1fr 1fr 0.8fr;
+  padding: 10px 16px;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-sm);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.vt-row {
+  display: grid;
+  grid-template-columns: 1.2fr 1.5fr 1.2fr 1.2fr 1fr 1fr 0.8fr;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+  align-items: center;
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  transition: var(--transition);
+}
+
+.vt-row:hover { background: var(--bg-secondary); }
+.vt-row:last-child { border-bottom: none; }
+
+.reg-no { font-weight: 600; color: var(--text-primary); font-size: 0.85rem; }
+.vehicle-year { font-size: 0.72rem; color: var(--text-muted); }
+.vehicle-type { font-weight: 600; color: var(--text-primary); font-size: 0.82rem; }
+.vehicle-make { font-size: 0.72rem; color: var(--text-muted); }
+
+.fuel-cell { display: flex; flex-direction: column; gap: 4px; }
+.fuel-val { font-size: 0.78rem; font-weight: 700; }
+.fuel-val.success { color: var(--success); }
+.fuel-val.warning { color: var(--warning); }
+.fuel-val.danger { color: var(--danger); }
+.fuel-bar { height: 4px; background: var(--bg-secondary); border-radius: 2px; width: 80px; }
+.fuel-fill { height: 100%; border-radius: 2px; }
+.fuel-fill.success { background: var(--success); }
+.fuel-fill.warning { background: var(--warning); }
+.fuel-fill.danger { background: var(--danger); }
+
+.status-pill.maintenance { background: rgba(245,158,11,0.1); color: var(--warning); padding: 3px 10px; border-radius: 20px; font-size: 0.72rem; font-weight: 600; }
+
+@media (max-width: 1024px) {
+  .vt-header { display: none; }
+  .vt-row { grid-template-columns: 1fr 1fr; gap: 8px; }
+}

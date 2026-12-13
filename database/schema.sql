@@ -1,0 +1,94 @@
+-- SafeDrive AI Database Schema
+-- MongoDB is used, this is for reference only
+
+-- Users Collection
+-- {
+--   _id: ObjectId,
+--   name: String,
+--   email: String (unique),
+--   password: String (hashed),
+--   phone: String,
+--   role: String (admin/manager/viewer),
+--   isActive: Boolean,
+--   createdAt: Date,
+--   updatedAt: Date
+-- }
+
+-- Drivers Collection
+-- {
+--   _id: ObjectId,
+--   name: String,
+--   phone: String,
+--   email: String,
+--   license: String (unique),
+--   licenseExpiry: Date,
+--   vehicle: ObjectId (ref: Vehicle),
+--   safetyScore: Number (0-100),
+--   totalAlerts: Number,
+--   status: String (active/inactive/on-leave),
+--   joinedDate: Date,
+--   createdBy: ObjectId (ref: User),
+--   createdAt: Date
+-- }
+
+-- Vehicles Collection
+-- {
+--   _id: ObjectId,
+--   regNo: String (unique),
+--   type: String,
+--   make: String,
+--   model: String,
+--   year: Number,
+--   driver: ObjectId (ref: Driver),
+--   status: String (active/inactive/maintenance),
+--   fuelLevel: Number,
+--   mileage: Number,
+--   lastService: Date,
+--   insuranceExpiry: Date,
+--   createdAt: Date
+-- }
+
+-- Alerts Collection
+-- {
+--   _id: ObjectId,
+--   type: String (drowsiness/phone/seatbelt/helmet/lane/accident/emotion),
+--   title: String,
+--   description: String,
+--   severity: String (low/medium/high/critical),
+--   status: String (active/acknowledged/resolved),
+--   driver: ObjectId (ref: Driver),
+--   vehicle: ObjectId (ref: Vehicle),
+--   confidence: Number,
+--   imageUrl: String,
+--   acknowledgedBy: ObjectId (ref: User),
+--   resolvedBy: ObjectId (ref: User),
+--   createdAt: Date
+-- }
+
+-- Reports Collection
+-- {
+--   _id: ObjectId,
+--   title: String,
+--   type: String (weekly/monthly/quarterly/incident),
+--   status: String (generating/ready/failed),
+--   startDate: Date,
+--   endDate: Date,
+--   totalAlerts: Number,
+--   safetyScore: Number,
+--   totalDrivers: Number,
+--   generatedBy: ObjectId (ref: User),
+--   createdAt: Date
+-- }
+
+-- DetectionLogs Collection
+-- {
+--   _id: ObjectId,
+--   type: String,
+--   confidence: Number,
+--   driver: ObjectId (ref: Driver),
+--   vehicle: ObjectId (ref: Vehicle),
+--   imageUrl: String,
+--   processed: Boolean,
+--   alertCreated: Boolean,
+--   createdAt: Date
+-- }

@@ -1,0 +1,75 @@
+.mb-24 { margin-bottom: 24px; }
+.mb-16 { margin-bottom: 16px; }
+
+.live-time {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.live-dot-sm {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--success);
+  animation: pulse 1.5s infinite;
+}
+
+.chart-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+}
+
+.recent-alerts-list { display: flex; flex-direction: column; gap: 8px; }
+
+.recent-alert-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-secondary);
+}
+
+.ra-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.recent-alert-item.critical .ra-dot { background: var(--danger); }
+.recent-alert-item.high .ra-dot { background: var(--danger); }
+.recent-alert-item.medium .ra-dot { background: var(--warning); }
+.recent-alert-item.low .ra-dot { background: var(--info); }
+
+.ra-info { flex: 1; }
+.ra-type { font-size: 0.8rem; font-weight: 600; color: var(--text-primary); }
+.ra-meta { font-size: 0.72rem; color: var(--text-muted); margin-top: 2px; }
+.ra-time { font-size: 0.72rem; color: var(--text-muted); white-space: nowrap; }
+
+.stat-mini {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 20px;
+}
+
+.stat-icon { font-size: 2rem; }
+.stat-icon.drowsy { color: var(--warning); }
+.stat-icon.phone { color: var(--danger); }
+.stat-icon.seatbelt { color: var(--info); }
+.stat-icon.accident { color: #ff6b6b; }
+
+.stat-val { font-size: 1.5rem; font-weight: 700; color: var(--text-primary); }
+.stat-lbl { font-size: 0.72rem; color: var(--text-muted); margin-top: 2px; }
